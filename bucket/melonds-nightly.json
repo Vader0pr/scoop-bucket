@@ -1,12 +1,12 @@
 {
-    "version": "7a2b317",
+    "version": "068ef39",
     "description": "MelonDS - Nintendo DS emulator (Nightly builds)",
     "homepage": "https://melonds.kuribo64.net/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://melonds.kuribo64.net/nightly/47930727186/melonDS-windows-x86_64.zip",
-            "hash": "8be5d6594ab3a83907a8faddb6ee6c9696c284a4bcdf88029e519cfbdcd92885"
+            "url": "https://melonds.kuribo64.net/nightly/48582025875/melonDS-windows-x86_64.zip",
+            "hash": "7600041d09a89a93e2f630daf20aff2c6eafec677e004f08baeeedb9c87120ef"
         }
     },
     "bin": "melonDS.exe",
