@@ -1,16 +1,16 @@
 {
-    "version": "0.1.577.28",
+    "version": "0.1.577.29",
     "description": "Open source singing synthesis platform (Beta releases)",
     "homepage": "http://www.openutau.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stakira/OpenUtau/releases/download/0.1.577.28-alpha/OpenUtau-win-x64.zip",
-            "hash": "07205f2b7b62291c4dfd7bfe4099f1a94d565c77e71ef1abd3ae4f6e5539e6ec"
+            "url": "https://github.com/stakira/OpenUtau/releases/download/0.1.577.29-alpha/OpenUtau-win-x64.zip",
+            "hash": "2b3e10f62890720641355791478aaa1307ac9967b833dde3419b0c7477fcd6df"
         },
         "arm64": {
-            "url": "https://github.com/stakira/OpenUtau/releases/download/0.1.577.28-alpha/OpenUtau-win-arm64.zip",
-            "hash": "bdf5ad2eaa25ef622701753bfd5932df515cd1d2ebad28f2d84e9af5f26906bf"
+            "url": "https://github.com/stakira/OpenUtau/releases/download/0.1.577.29-alpha/OpenUtau-win-arm64.zip",
+            "hash": "4c028c9423992cc3fb09b03e56a05545d6ebdec59965e8fff75d1dd20ef39dd6"
         }
     },
     "bin": "OpenUtau.exe",
